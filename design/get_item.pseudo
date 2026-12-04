@@ -9,22 +9,40 @@
 
 START get_item
 
-    # TODO 1: Identify the information the get-item process needs.
-    # Consider the current room, item in that room, and player's inventory.
+    # currentRoom stores the player's current room.
+    # roomItems stores the item available in each room.
+    # inventory stores the items the player has collected.
+    # requestedItem stores the item entered by the player
 
-    # TODO 2: Prompt for and receive the player's get-item command.
+    OUTPUT "Enter the name of the item you want to collect."
+    INPUT requestedItem
 
-    # TODO 3: Validate whether the requested item is available in the current
-    # room. Show the decision clearly.
+    SET requestedItem = lowercase(requestedItem)
 
-    # TODO 4: Describe what happens when the item request is valid.
-    # Include the inventory update and player output.
+   IF roomItems[currentRoom] is not NONE THEN
 
-    # TODO 5: Describe what happens when the item request is invalid.
-    # Include the output the player should receive.
+        SET availableItem = roomItems[currentRoom]
 
-    # TODO 6: Show how the process returns to or continues the larger gameplay
-    # loop after the command is handled.
+        IF requestedItem equals lowercase(availableItem) THEN
+
+            ADD availableItem to inventory
+            SET roomItems[currentRoom] = NONE
+
+            OUTPUT "You picked up the " + availableItem
+            OUTPUT "The item has been added to your inventory."
+
+            OUTPUT "That item is not in this room."
+            OUTPUT "Please enter the correct item name."
+
+        END IF
+
+    ELSE
+
+        OUTPUT "There is no item to collect in this room."
+
+    END IF
+
+    OUTPUT "Returning to the game."
 
 END get_item
 
