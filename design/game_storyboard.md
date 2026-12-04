@@ -7,25 +7,24 @@
 
 **Theme:**
 
-TODO: Name and briefly describe your game's theme.
+A spooky abandoned amusement park adventure.
 
 **Storyline:**
 
-TODO: In one short paragraph, explain the setting, the player's goal, the items
-the player must gather, and the threat created by the villain.
+The player is trapped inside the abandoned Moonlight Carnival after closing time. To escape before the park's Security Director catches them, the player must explore the carnival and collect six important items. These items include a flashlight, ticket stub, rusty key, fuse, first-aid kit, and gate pass. The player starts at the Main Gate and must avoid the Security Director's Control Room until every item has been collected. Collecting all six items allows the player to escape and win the game.
 
 ## Rooms
 
 Project One requires a minimum of eight rooms.
 
-1. TODO: Start room
-2. TODO: Room
-3. TODO: Room
-4. TODO: Room
-5. TODO: Room
-6. TODO: Room
-7. TODO: Room
-8. TODO: Villain room
+1. Main Gate (Start Room)
+2. Gift Shop
+3. Arcade
+4. Haunted House
+5. Ferris Wheel
+6. Funhouse
+7. Carousel
+8. Control Room (Villain Room)
 
 Add more rooms if your design needs them.
 
@@ -34,19 +33,19 @@ Add more rooms if your design needs them.
 With the minimum eight-room design, Project One requires at least six items.
 Every room except the start room and villain room must contain one item.
 
-1. TODO: Item
-2. TODO: Item
-3. TODO: Item
-4. TODO: Item
-5. TODO: Item
-6. TODO: Item
+1. Flashlight — Gift Shop
+2. Ticket Stub — Arcade
+3. Rusty Key — Haunted House
+4. Fuse — Ferris Wheel
+5. First-Aid Kit — Funhouse
+6. Gate Pass — Carousel
 
 If you add rooms beyond the minimum, add an item for every additional room
 except the start room and villain room.
 
 ## Villain
 
-TODO: Identify and briefly describe the villain.
+The Security Director is the villain. They patrol the Control Room and will catch the player if the player enters before collecting all six items.
 
 ## Storyboard and Map Check
 
