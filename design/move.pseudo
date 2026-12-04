@@ -7,19 +7,41 @@
 # Write pseudocode, not Python code. Use clear indentation and course-appropriate
 # keywords such as INPUT, OUTPUT, IF, ELSE, WHILE, SET, or similar terms.
 
-# TODO 1: Identify the information the movement process needs.
-# Consider the player's current room and movement command.
 
-# TODO 2: Prompt for and receive the player's movement command.
+# Project One Move-Between-Rooms Pseudocode
+#
+# Graded checkpoint: Module Five Project One
+# Later use: movement design for M7 Project Two
 
-# TODO 3: Validate whether the requested movement is possible from the
-# current room. Show the decision clearly.
+START move
 
-# TODO 4: Describe what happens when the movement command is valid.
-# Include the room update and player output.
+    # Information needed for movement
+    # currentRoom stores the player's current room.
+    # rooms stores the rooms and their connected directions.
+    # direction stores the direction entered by the player.
 
-# TODO 5: Describe what happens when the movement command is invalid.
-# Include the output the player should receive.
+    OUTPUT "Which direction would you like to go?"
+    OUTPUT "Enter north, south, east, or west."
 
-# TODO 6: Show how movement fits into repeated gameplay.
-# The final game continues accepting commands until a required ending occurs.
+    INPUT direction
+    SET direction = lowercase(direction)
+
+    # Check whether the direction is valid for the current room.
+
+    IF direction is connected to currentRoom THEN
+
+        SET currentRoom = room connected in that direction
+
+        OUTPUT "You moved " + direction
+        OUTPUT "You are now in " + currentRoom
+
+    ELSE
+
+        OUTPUT "You can't go that way."
+        OUTPUT "Please choose a direction connected to this room."
+
+    END IF
+
+    # Return to the main game so the player can continue playing.
+
+END move
